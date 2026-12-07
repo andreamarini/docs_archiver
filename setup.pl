@@ -31,7 +31,7 @@ $err=system("mkdir -p $HOME/.docs_archiver");
 open(SRC,">","$HOME/.docs_archiver/src.pl");
 print SRC "#!/usr/bin/perl\n";
 print SRC "\$SRC=\"$dir\";\n";
-print SRC "\$PAPERS_db=\"/home/marini/Papers/DATABASE/PAPERS\";\n";
+print SRC "\$PAPERS_db=\"/home/marini/Papers/DATABASE/";\n";
 print SRC "use lib \"$dir/libs\";\n";
 print SRC "use lib \"$dir/ydb/libs\";\n";
 print SRC "use lib \"$dir/ydb/libs/utils\";\n";
